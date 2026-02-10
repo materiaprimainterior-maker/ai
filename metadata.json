@@ -1,0 +1,7 @@
+{
+  "name": "ai architte",
+  "description": "ai",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
